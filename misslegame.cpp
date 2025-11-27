@@ -8,7 +8,7 @@ using namespace std;
 
 //*
 
-//*   AUTHOR: Aiden Cintron AKA the goat
+//*   AUTHOR: the goat
 
 //*
 
